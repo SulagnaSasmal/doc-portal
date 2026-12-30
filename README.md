@@ -69,9 +69,7 @@ doc-portal/
 │   │   ├── layout.css
 │   │   └── components.css
 │   └── js/
-│       ├── theme.js
-│       ├── search.js
-│       └── filter.js
+│       └── theme.js
 └── data/
     └── projects.json   Project manifest
 ```
