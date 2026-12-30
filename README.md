@@ -8,27 +8,40 @@ A centralized documentation portfolio hub by **Sulagna Sasmal** — Technical Wr
 
 ## What it is
 
-Doc-Portal is a polished, GitHub Pages–hosted hub that presents all documentation portfolio projects in one place. It matches the visual language of [sulagnasasmal.com](https://sulagnasasmal.com) and integrates DocCraft AI as a featured tool.
+Doc-Portal is a polished, GitHub Pages–hosted hub that presents all documentation portfolio projects in one place.
 
 ## Projects included
 
-| Project | Type | Industry |
-|---|---|---|
-| PayPlus Payments API | API Reference | FinTech |
-| PayPlus Admin Guide | Admin Guide | FinTech |
-| US Payments Hub | Knowledge Base | FinTech |
-| US ACH Processing Docs | Knowledge Base | FinTech |
-| NICE Actimize Platform Docs | Enterprise Docs | Compliance |
-| SunBridge Asset Atrium Manager | Enterprise Docs | Enterprise |
-| DocCraft AI | AI Tool | AI/ML |
-| PPT2Video API | API Reference | AI/ML |
+18 documentation projects. Projects marked as a fictional product document an invented product.
+
+| Project | Type | Industry | Note |
+|---|---|---|---|
+| [PayPlus Payments API](https://sulagnasasmal.github.io/payments-api-guide/) | API Reference | FinTech | Fictional product |
+| [CaseForge AML API](https://sulagnasasmal.github.io/caseforge-api-docs/) | API Reference | Compliance | Fictional product |
+| [VaultPay API Docs](https://sulagnasasmal.github.io/vaultpay-api-docs/) | API Reference | FinTech | Fictional product |
+| [PayPlus Admin Guide](https://sulagnasasmal.github.io/payplus-admin-guide/) | Admin Guide | FinTech | Fictional product |
+| [CaseForge SDK Docs](https://sulagnasasmal.github.io/caseforge-sdk-docs/) | SDK Docs | Compliance | Fictional product |
+| [NexaFlow SDK Docs](https://sulagnasasmal.github.io/nexaflow-sdk-docs/) | SDK Docs | Developer Tools | Fictional product |
+| [CaseForge Onboarding](https://sulagnasasmal.github.io/caseforge-onboarding/) | Onboarding | Compliance | Fictional product |
+| [Developer Onboarding](https://sulagnasasmal.github.io/developer-onboarding/) | Onboarding | FinTech | Fictional product |
+| [FinTech Learning Academy](https://sulagnasasmal.github.io/fintech-learning-academy/) | Tutorial | FinTech |  |
+| [Payments Developer Tutorials](https://sulagnasasmal.github.io/payments-tutorial-series/) | Tutorial | FinTech | Fictional product |
+| [Docs-as-Code Guide](https://sulagnasasmal.github.io/docs-as-code-portal/) | Tutorial | Developer Tools |  |
+| [BSA / AML Compliance Training](https://sulagnasasmal.github.io/aml-compliance-training/) | Training | Compliance |  |
+| [US Payments Hub](https://sulagnasasmal.github.io/us-payments-hub/) | Knowledge Base | FinTech |  |
+| [US ACH Processing Docs](https://sulagnasasmal.github.io/us-ach-payment-processing-docs/) | Knowledge Base | FinTech |  |
+| [SunBridge Asset Atrium](https://sulagnasasmal.github.io/enterprise-investment-management-platform-docs/) | Enterprise Docs | Enterprise | Fictional product |
+| [Compliance & Regulatory Hub](https://sulagnasasmal.github.io/compliance-regulatory-hub/) | Enterprise Docs | Compliance | Fictional product |
+| [FraudShield AI Engine](https://sulagnasasmal.github.io/fraudshield-docs/) | Enterprise Docs | Compliance | Fictional product |
+| [Docs Content Strategy](https://sulagnasasmal.github.io/docs-content-strategy/) | Content Strategy | Developer Tools |  |
+
+The six AI tools are listed on the [AI tools page](https://sulagnasasmal.github.io/ai-doc-tools/).
 
 ## Features
 
 - **Filterable project grid** — filter by doc type and industry
-- **Live client-side search** — fuzzy search across title, description, and tags
+- **Search** — matches words in the title, description and topics
 - **Dark / light mode** — persisted in `localStorage`
-- **DocCraft AI integration** — featured section + deep link
 - **Responsive** — 3-column → 2-column → 1-column at breakpoints
 - **Zero build step** — pure HTML/CSS/JS, GitHub Pages ready
 
@@ -36,8 +49,7 @@ Doc-Portal is a polished, GitHub Pages–hosted hub that presents all documentat
 
 Matches portfolio at [sulagnasasmal.com](https://sulagnasasmal.com):
 - **Fonts:** Outfit (headings) · Inter (body) · JetBrains Mono (labels/code)
-- **Accent:** Amber `#d97706`
-- **Signature detail:** `portal.json` terminal panel in hero (mirrors `profile.json` on portfolio)
+- **Accent:** Amber `#b45309`
 
 ## Stack
 
@@ -49,8 +61,8 @@ Matches portfolio at [sulagnasasmal.com](https://sulagnasasmal.com):
 
 ```
 doc-portal/
-├── index.html          Home page
-├── projects.html       Full filterable project grid
+├── index.html          The whole portal
+├── projects.html       Redirect for old links
 ├── assets/
 │   ├── css/
 │   │   ├── tokens.css
@@ -66,36 +78,12 @@ doc-portal/
 
 ## Deployment
 
-This site deploys automatically to GitHub Pages from the `main` branch.
+This site deploys automatically to GitHub Pages from the `master` branch.
 
-To deploy manually: push to `main` → GitHub Pages picks it up from `/` root.
+To deploy manually: push to `master` → GitHub Pages picks it up from `/` root.
 
 Optional custom domain: add a `CNAME` file containing `docs.sulagnasasmal.com`.
 
 ---
 
 *Part of the technical writing portfolio at [sulagnasasmal.com](https://sulagnasasmal.com)*
-
----
-
-## Status
-
-**Infrastructure — Documentation Hub — Live / Production**
-
-| Feature | Status |
-|---------|--------|
-| Filterable project grid | Complete |
-| Client-side fuzzy search | Complete |
-| Dark / light mode (theme.js) | Complete |
-| DocCraft AI featured section | Complete |
-| Responsive layout (3-col → 1-col) | Complete |
-| Terminal-style portal.json hero panel | Complete |
-| `projects.json` data manifest | Complete |
-
-## Pending / Future Enhancements
-
-- Add new repos to `data/projects.json` as they are published:
-  - `caseforge-sdk-docs`, `nexaflow-sdk-docs`, `developer-onboarding`, `aml-compliance-training`, `fraudshield-docs`
-- Analytics integration (DocPulse tracker embed)
-- Project status badges (live / in-progress / archived)
-- RSS feed of recently updated projects

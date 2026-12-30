@@ -9,7 +9,6 @@
 
   function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem(STORAGE_KEY, theme);
     updateToggleIcon(theme);
   }
 
@@ -37,11 +36,13 @@
     if (btn) {
       btn.addEventListener('click', function () {
         const current = document.documentElement.getAttribute('data-theme');
-        applyTheme(current === 'dark' ? 'light' : 'dark');
+        const next = current === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        localStorage.setItem(STORAGE_KEY, next);
       });
     }
 
-    // Sync across tabs
+    // Follow the system theme until the visitor picks one
     prefersDark.addEventListener('change', function (e) {
       if (!localStorage.getItem(STORAGE_KEY)) {
         applyTheme(e.matches ? 'dark' : 'light');
