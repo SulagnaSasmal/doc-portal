@@ -15,7 +15,6 @@
   function updateToggleIcon(theme) {
     const btn = document.getElementById('theme-toggle');
     if (!btn) return;
-    btn.textContent = theme === 'dark' ? '☀️' : '🌙';
     btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
   }
 

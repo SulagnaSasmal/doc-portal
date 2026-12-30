@@ -48,8 +48,8 @@ The six AI tools are listed on the [AI tools page](https://sulagnasasmal.github.
 ## Design
 
 Matches portfolio at [sulagnasasmal.com](https://sulagnasasmal.com):
-- **Fonts:** Outfit (headings) · Inter (body) · JetBrains Mono (labels/code)
-- **Accent:** Amber `#b45309`
+- **Fonts:** Atkinson Hyperlegible Next and Mono, served from `assets/fonts`
+- **Colours:** the same purple, pastel and dark-mode tokens as the portfolio
 
 ## Stack
 
